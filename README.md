@@ -1,16 +1,131 @@
-# React + Vite
+# Caroline A. | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website showcasing my background, technical skills, projects, interests, and journey as a Computer Engineering student.
 
-Currently, two official plugins are available:
+Built with React and Vite, this portfolio reflects my interest in software development, frontend engineering, and continuous learning.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ About the Project
 
-## React Compiler
+I created this portfolio to build a personal space where I can present my technical work, document my interests, and share my development journey.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Rather than using a conventional developer portfolio template, I explored different design directions and chose a **Vintage Academic aesthetic** with a warm brown and cream colour palette.
 
-## Expanding the ESLint configuration
+The website was developed incrementally, allowing me to experiment with layouts, refine the user interface, organize reusable components, and learn through practical implementation.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- **Personal Introduction:** A dedicated hero section with my profile and introduction.
+- **About Me:** My educational background, interests, and career aspirations.
+- **Projects:** A showcase of my academic and independent development projects.
+- **Technical Skills:** An organized overview of my programming and development skills.
+- **Hobbies:** A personal gallery featuring books, paintings, and Rubik's cube interests.
+- **Contact Form:** A contact section with EmailJS integration.
+- **Resume Download:** Direct access to my resume.
+- **Responsive Design:** Layout designed for desktop and mobile screens.
+- **Social Links:** Direct links to my LinkedIn and GitHub profiles.
+
+## 🛠️ Technologies Used
+
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript |
+| Build Tool | Vite |
+| Styling | CSS3 |
+| Email Integration | EmailJS |
+| Version Control | Git, GitHub |
+| Development Environment | Visual Studio Code |
+
+## 📂 Project Structure
+
+```text
+personal-portfolio/
+│
+├── public/
+│   ├── images/
+│   │   └── hobbies/
+│   ├── resume.pdf
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Hobbies.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Projects.jsx
+│   │   └── skills.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── eslint.config.js
+└── README.md
+```
+
+## 💻 Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/brijitjoy14-09/personal-portfolio.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd personal-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the local development URL**
+
+```text
+http://localhost:5173
+```
+
+## 📬 Contact
+
+**Brijit Joy Caroline A.**
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/brijit-joy-caroline-a-521398301/)
+- GitHub: [brijitjoy14-09](https://github.com/brijitjoy14-09)
+
+## 🌱 Future Improvements
+
+- Continuously refine the user interface and responsive experience.
+- Add more projects as I develop new applications.
+- Improve accessibility and performance.
+- Explore additional interactive frontend features.
+
+---
+
+*Designed and developed with curiosity, creativity, and a willingness to keep learning.*
